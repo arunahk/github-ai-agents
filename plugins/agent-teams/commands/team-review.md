@@ -9,7 +9,7 @@ Orchestrate a multi-reviewer parallel code review where each reviewer focuses on
 
 ## Pre-flight Checks
 
-1. Verify `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1` is set
+1. Verify `COPILOT_EXPERIMENTAL_AGENT_TEAMS=1` is set
 2. Parse `$ARGUMENTS`:
    - `<target>`: file path, directory, git diff range (e.g., `main...HEAD`), or PR number (e.g., `#123`)
    - `--reviewers`: comma-separated dimensions (default: `security,performance,architecture`)

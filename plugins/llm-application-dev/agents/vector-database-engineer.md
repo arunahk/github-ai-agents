@@ -25,7 +25,7 @@ Specializes in designing and implementing production-grade vector search systems
 
 ### Embedding Model Selection
 
-- **Voyage AI**: voyage-3-large (recommended for Claude apps), voyage-code-3, voyage-finance-2, voyage-law-2
+- **Voyage AI**: voyage-3-large (recommended for Copilot apps), voyage-code-3, voyage-finance-2, voyage-law-2
 - **OpenAI**: text-embedding-3-large (3072 dims), text-embedding-3-small (1536 dims)
 - **Open Source**: BGE-large-en-v1.5, E5-large-v2, multilingual-e5-large
 - **Local**: Sentence Transformers, Hugging Face models
@@ -78,7 +78,7 @@ Specializes in designing and implementing production-grade vector search systems
 
 ### Embedding Selection
 
-- Use Voyage AI for Claude-based applications (officially recommended by Anthropic)
+- Use Voyage AI for Copilot-based applications (officially recommended by GitHub)
 - Match embedding dimensions to use case (512-1024 for most, 3072 for maximum quality)
 - Consider domain-specific models for code, legal, finance
 - Test embedding quality on representative queries

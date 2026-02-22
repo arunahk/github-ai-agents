@@ -11,13 +11,13 @@ Display the current state of an active agent team including members, tasks, and 
 
 1. Parse `$ARGUMENTS` for team name and flags:
    - If team name provided, use it directly
-   - If no team name, check `~/.claude/teams/` for active teams
+   - If no team name, check `~/.github/copilot/teams/` for active teams
    - If multiple teams exist and no name specified, list all teams and ask user to choose
    - `--tasks`: show only task details
    - `--members`: show only member details
    - `--json`: output raw JSON instead of formatted table
 
-2. Read team config from `~/.claude/teams/{team-name}/config.json` using the Read tool
+2. Read team config from `~/.github/copilot/teams/{team-name}/config.json` using the Read tool
 3. Call `TaskList` to get current task state
 
 ## Phase 2: Status Display

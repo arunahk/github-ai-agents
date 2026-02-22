@@ -587,7 +587,7 @@ class LLMIntegrationLayer:
     def __init__(self):
         self.providers = {
             'openai': OpenAIProvider(),
-            'anthropic': AnthropicProvider(),
+            'github': GitHubProvider(),
             'local': LocalLLMProvider()
         }
         self.current_provider = None

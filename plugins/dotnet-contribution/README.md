@@ -12,7 +12,7 @@ This plugin provides agents, skills, and patterns for building production-grade 
 
 | Agent              | Model  | Description                                                                        |
 | ------------------ | ------ | ---------------------------------------------------------------------------------- |
-| `dotnet-architect` | Sonnet | Expert .NET architect for API development, code review, and architecture decisions |
+| `dotnet-architect` | GPT-4o-mini | Expert .NET architect for API development, code review, and architecture decisions |
 
 ### Skills
 
@@ -32,17 +32,17 @@ This plugin provides agents, skills, and patterns for building production-grade 
 
 ## Usage
 
-### With Claude Code CLI
+### With GitHub Copilot CLI
 
 ```bash
 # General .NET architecture help
-claude -p "Act as dotnet-architect and design a caching strategy for my product catalog"
+copilot -p "Act as dotnet-architect and design a caching strategy for my product catalog"
 
 # Code review
-claude -p "Act as dotnet-architect and review this async code for issues"
+copilot -p "Act as dotnet-architect and review this async code for issues"
 
 # Implementation help
-claude -p "Use dotnet-backend-patterns skill to implement a repository with Dapper"
+copilot -p "Use dotnet-backend-patterns skill to implement a repository with Dapper"
 ```
 
 ### Example Prompts

@@ -181,6 +181,22 @@ Next.js, React + Vite, and Node.js project setup with pnpm and TypeScript best p
 | **database-design**     | Database architecture and schema design | `/plugin install database-design`     |
 | **database-migrations** | Database migration automation           | `/plugin install database-migrations` |
 
+---
+
+### VS Code: Local Marketplace Browser (optional)
+
+If you prefer to browse this repository's Copilot marketplace from VS Code without installing plugins automatically, there's a minimal local extension scaffold at `vscode/marketplace-browser` that provides a read-only catalog view. It reads `.github/copilot-plugin/marketplace.json` and shows plugin metadata; actions are explicit and non-destructive (copy install command, open plugin folder, view docs, or prefill the install command into a terminal).
+
+To use it locally:
+
+```bash
+# open this repo in VS Code, then run the Extension Development Host (Debug -> Run Extension)
+# In the host window, open Command Palette and run: "Copilot: Open Marketplace"
+```
+
+This reproduces the README behavior: the marketplace is discoverable but agents/skills are only loaded when you explicitly run `/plugin install <name>`.
+
+
 ### 🚨 Operations (4 plugins)
 
 | Plugin                       | Description                           | Install                                    |
@@ -320,7 +336,7 @@ plugins/python-development/
 ### Step 1: Add the Marketplace
 
 ```bash
-/plugin marketplace add wshobson/agents
+/plugin marketplace add arunahk/agents
 ```
 
 This makes all 67 plugins available for installation, but **does not load any agents or tools** into your context.
@@ -340,7 +356,7 @@ Install only the plugins you need:
 /plugin install backend-development
 ```
 
-Each installed plugin loads **only its specific agents and commands** into Claude's context.
+Each installed plugin loads **only its specific agents and commands** into Copilot's context.
 
 ## Plugin Design Principles
 
@@ -348,7 +364,7 @@ Each installed plugin loads **only its specific agents and commands** into Claud
 
 - Each plugin does **one thing well** (Unix philosophy)
 - Clear, focused purposes (describable in 5-10 words)
-- Average plugin size: **3.4 components** (follows Anthropic's 2-8 pattern)
+- Average plugin size: **3.4 components** (follows GitHub's 2-8 pattern)
 
 ### Minimal Token Usage
 

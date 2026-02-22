@@ -1,10 +1,10 @@
 # Agent Skills
 
-Agent Skills are modular packages that extend Claude's capabilities with specialized domain knowledge, following Anthropic's [Agent Skills Specification](https://github.com/anthropics/skills/blob/main/agent_skills_spec.md). This plugin ecosystem includes **129 specialized skills** across 27 plugins, enabling progressive disclosure and efficient token usage.
+Agent Skills are modular packages that extend Copilot's capabilities with specialized domain knowledge, following GitHub's [Agent Skills Specification](https://github.com/github/skills/blob/main/agent_skills_spec.md). This plugin ecosystem includes **129 specialized skills** across 27 plugins, enabling progressive disclosure and efficient token usage.
 
 ## Overview
 
-Skills provide Claude with deep expertise in specific domains without loading everything into context upfront. Each skill includes:
+Skills provide Copilot with deep expertise in specific domains without loading everything into context upfront. Each skill includes:
 
 - **YAML Frontmatter**: Name and activation criteria
 - **Progressive Disclosure**: Metadata → Instructions → Resources
@@ -266,7 +266,7 @@ Skills provide Claude with deep expertise in specific domains without loading ev
 
 ### Activation
 
-Skills are automatically activated when Claude detects matching patterns in your request:
+Skills are automatically activated when Copilot detects matching patterns in your request:
 
 ```
 User: "Set up Kubernetes deployment with Helm chart"
@@ -306,7 +306,7 @@ fastapi-templates skill → Supplies production-ready templates
 
 ## Specification Compliance
 
-All 107 skills follow the [Agent Skills Specification](https://github.com/anthropics/skills/blob/main/agent_skills_spec.md):
+All 107 skills follow the [Agent Skills Specification](https://github.com/github/skills/blob/main/agent_skills_spec.md):
 
 - ✓ Required `name` field (hyphen-case)
 - ✓ Required `description` field with "Use when" clause
@@ -354,5 +354,5 @@ plugins/{plugin-name}/
 
 ## Resources
 
-- [Anthropic Skills Repository](https://github.com/anthropics/skills)
-- [Agent Skills Documentation](https://docs.claude.com/en/docs/claude-code/skills)
+- [GitHub Skills Repository](https://github.com/github/skills)
+- [Agent Skills Documentation](https://github.com/features/copilot)

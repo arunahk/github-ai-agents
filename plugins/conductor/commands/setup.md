@@ -353,7 +353,7 @@ Template populated with:
 
 ### 7. conductor/code_styleguides/
 
-Generate selected style guides from `$CLAUDE_PLUGIN_ROOT/templates/code_styleguides/`
+Generate selected style guides from `$COPILOT_PLUGIN_ROOT/templates/code_styleguides/`
 
 ## State Management
 

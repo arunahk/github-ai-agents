@@ -1,6 +1,6 @@
 # Agent Teams Plugin
 
-Orchestrate multi-agent teams for parallel code review, hypothesis-driven debugging, and coordinated feature development using Claude Code's experimental [Agent Teams](https://code.claude.com/docs/en/agent-teams) feature.
+Orchestrate multi-agent teams for parallel code review, hypothesis-driven debugging, and coordinated feature development using GitHub Copilot's experimental [Agent Teams](https://github.com/features/copilot/docs/en/agent-teams) feature.
 
 ## Setup
 
@@ -9,10 +9,10 @@ Orchestrate multi-agent teams for parallel code review, hypothesis-driven debugg
 1. Enable the experimental Agent Teams feature:
 
 ```bash
-export CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1
+export COPILOT_EXPERIMENTAL_AGENT_TEAMS=1
 ```
 
-2. Configure teammate display mode in your `~/.claude/settings.json`:
+2. Configure teammate display mode in your `~/.github/copilot/settings.json`:
 
 ```json
 {
@@ -31,13 +31,13 @@ Available display modes:
 First, add the marketplace (if you haven't already):
 
 ```
-/plugin marketplace add wshobson/agents
+/plugin marketplace add arunahk/agents
 ```
 
 Then install the plugin:
 
 ```
-/plugin install agent-teams@claude-code-workflows
+/plugin install agent-teams@copilot-workflows
 ```
 
 ## Features
@@ -150,4 +150,4 @@ Interactively configure team composition with custom roles and agent types.
 4. **Monitor with `/team-status`** — Check progress regularly and use `/team-delegate --rebalance` if work is uneven
 5. **Graceful shutdown** — Always use `/team-shutdown` rather than killing processes manually
 6. **Keep teams small** — 2-4 teammates is optimal; larger teams increase coordination overhead
-7. **Use Shift+Tab** — Claude Code's built-in delegate mode (Shift+Tab) complements these commands for ad-hoc delegation
+7. **Use Shift+Tab** — GitHub Copilot's built-in delegate mode (Shift+Tab) complements these commands for ad-hoc delegation

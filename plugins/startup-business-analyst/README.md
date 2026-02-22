@@ -4,7 +4,7 @@ Comprehensive business analysis plugin specialized for early-stage startups, pro
 
 ## Overview
 
-This plugin equips Claude with expert-level startup business analysis capabilities, focusing on the critical calculations and strategic insights needed by entrepreneurs, founders, and investors.
+This plugin equips Copilot with expert-level startup business analysis capabilities, focusing on the critical calculations and strategic insights needed by entrepreneurs, founders, and investors.
 
 ## Features
 
@@ -29,7 +29,7 @@ This plugin equips Claude with expert-level startup business analysis capabiliti
 ## Installation
 
 ```bash
-/plugin install startup-business-analyst@claude-code-workflows
+/plugin install startup-business-analyst@copilot-workflows
 ```
 
 ## Usage
@@ -193,20 +193,20 @@ Business model coverage:
 
 ## Requirements
 
-- Claude Code CLI
+- GitHub Copilot CLI
 - Internet access (for web research capabilities)
 - No external dependencies
 
 ## Model Configuration
 
 - **Agent Model**: `inherit` (uses your session default model)
-- **Recommended**: Sonnet for balance of speed and quality
-- **Use Opus for**: Complex multi-market analysis or detailed financial models
+- **Recommended**: GPT-4o-mini for balance of speed and quality
+- **Use GPT-4o for**: Complex multi-market analysis or detailed financial models
 
 ## Contributing
 
 Found an issue or have suggestions? Please open an issue or PR at:
-https://github.com/wshobson/agents
+https://github.com/arunahk/agents
 
 ## License
 

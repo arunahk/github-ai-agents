@@ -9,7 +9,7 @@ Debug complex issues using the Analysis of Competing Hypotheses (ACH) methodolog
 
 ## Pre-flight Checks
 
-1. Verify `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1` is set
+1. Verify `COPILOT_EXPERIMENTAL_AGENT_TEAMS=1` is set
 2. Parse `$ARGUMENTS`:
    - `<error-description-or-file>`: description of the bug, error message, or path to a file exhibiting the issue
    - `--hypotheses N`: number of hypotheses to generate (default: 3)

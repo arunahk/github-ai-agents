@@ -14,7 +14,7 @@ Gracefully shut down an active agent team by sending shutdown requests to all te
    - `--force`: skip waiting for graceful shutdown responses
    - `--keep-tasks`: preserve task list after cleanup
 
-2. Read team config from `~/.claude/teams/{team-name}/config.json` using the Read tool
+2. Read team config from `~/.github/copilot/teams/{team-name}/config.json` using the Read tool
 3. Call `TaskList` to check for in-progress tasks
 
 4. If there are in-progress tasks and `--force` is not set:
@@ -47,4 +47,4 @@ For each teammate in the team:
 
 2. Unless `--keep-tasks` is set, call `Teammate` tool with `operation: "cleanup"` to remove team and task directories
 
-3. If `--keep-tasks` is set, inform user: "Task list preserved at ~/.claude/tasks/{team-name}/"
+3. If `--keep-tasks` is set, inform user: "Task list preserved at ~/.github/copilot/tasks/{team-name}/"

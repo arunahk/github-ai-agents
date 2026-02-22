@@ -9,8 +9,8 @@ Spawn a multi-agent team using preset configurations or custom composition. Hand
 
 ## Pre-flight Checks
 
-1. Verify that `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1` is set:
-   - If not set, inform the user: "Agent Teams requires the experimental feature flag. Set `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1` in your environment."
+1. Verify that `COPILOT_EXPERIMENTAL_AGENT_TEAMS=1` is set:
+   - If not set, inform the user: "Agent Teams requires the experimental feature flag. Set `COPILOT_EXPERIMENTAL_AGENT_TEAMS=1` in your environment."
    - Stop execution if not enabled
 
 2. Parse arguments from `$ARGUMENTS`:

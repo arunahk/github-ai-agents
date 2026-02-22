@@ -39,7 +39,7 @@ Master Retrieval-Augmented Generation (RAG) to build LLM applications that provi
 **Models (2026):**
 | Model | Dimensions | Best For |
 |-------|------------|----------|
-| **voyage-3-large** | 1024 | Claude apps (Anthropic recommended) |
+| **voyage-3-large** | 1024 | Copilot apps (GitHub recommended) |
 | **voyage-code-3** | 1024 | Code search |
 | **text-embedding-3-large** | 3072 | OpenAI apps, high accuracy |
 | **text-embedding-3-small** | 1536 | OpenAI apps, cost-effective |
@@ -71,7 +71,7 @@ Master Retrieval-Augmented Generation (RAG) to build LLM applications that provi
 
 ```python
 from langgraph.graph import StateGraph, START, END
-from langchain_anthropic import ChatAnthropic
+from langchain_openai import ChatOpenAI
 from langchain_voyageai import VoyageAIEmbeddings
 from langchain_pinecone import PineconeVectorStore
 from langchain_core.documents import Document
@@ -85,7 +85,7 @@ class RAGState(TypedDict):
     answer: str
 
 # Initialize components
-llm = ChatAnthropic(model="claude-sonnet-4-6")
+llm = ChatOpenAI(model="gpt-4o-mini")
 embeddings = VoyageAIEmbeddings(model="voyage-3-large")
 vectorstore = PineconeVectorStore(index_name="docs", embedding=embeddings)
 retriever = vectorstore.as_retriever(search_kwargs={"k": 4})

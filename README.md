@@ -1,12 +1,12 @@
-# Claude Code Plugins: Orchestration and Automation
+# GitHub Copilot Agents: Orchestration and Automation
 
-> **⚡ Updated for Opus 4.6, Sonnet 4.6 & Haiku 4.5** — Three-tier model strategy for optimal performance
+> **⚡ Optimized for GPT-4o & GPT-4o-mini** — Multi-tier model strategy for optimal performance
 
-[![Run in Smithery](https://smithery.ai/badge/skills/wshobson)](https://smithery.ai/skills?ns=wshobson&utm_source=github&utm_medium=badge)
+[![Run in Smithery](https://smithery.ai/badge/skills/arunahk)](https://smithery.ai/skills?ns=arunahk&utm_source=github&utm_medium=badge)
 
-> **🎯 Agent Skills Enabled** — 146 specialized skills extend Claude's capabilities across plugins with progressive disclosure
+> **🎯 Agent Skills Enabled** — 146 specialized skills extend GitHub Copilot's capabilities across plugins with progressive disclosure
 
-A comprehensive production-ready system combining **112 specialized AI agents**, **16 multi-agent workflow orchestrators**, **146 agent skills**, and **79 development tools** organized into **72 focused, single-purpose plugins** for [Claude Code](https://docs.claude.com/en/docs/claude-code/overview).
+A comprehensive production-ready system combining **112 specialized AI agents**, **16 multi-agent workflow orchestrators**, **146 agent skills**, and **79 development tools** organized into **72 focused, single-purpose plugins** for [GitHub Copilot](https://github.com/features/copilot).
 
 ## Overview
 
@@ -25,7 +25,7 @@ This unified repository provides everything needed for intelligent automation an
 - **100% Agent Coverage**: All plugins include specialized agents
 - **Agent Skills**: 146 specialized skills following for progressive disclosure and token efficiency
 - **Clear Organization**: 23 categories with 1-6 plugins each for easy discovery
-- **Efficient Design**: Average 3.4 components per plugin (follows Anthropic's 2-8 pattern)
+- **Efficient Design**: Average 3.4 components per plugin (follows GitHub's 2-8 pattern)
 
 ### How It Works
 
@@ -43,10 +43,10 @@ Each plugin is completely isolated with its own agents, commands, and skills:
 
 ### Step 1: Add the Marketplace
 
-Add this marketplace to Claude Code:
+Add this marketplace to GitHub Copilot:
 
 ```bash
-/plugin marketplace add wshobson/agents
+/plugin marketplace add arunahk/agents
 ```
 
 This makes all 72 plugins available for installation, but **does not load any agents or tools** into your context.
@@ -79,7 +79,39 @@ Install the plugins you need:
 /plugin install full-stack-orchestration   # Multi-agent workflows
 ```
 
-Each installed plugin loads **only its specific agents, commands, and skills** into Claude's context.
+Each installed plugin loads **only its specific agents, commands, and skills** into GitHub Copilot's context.
+
+### VS Code: Local Marketplace Browser (optional)
+
+If you prefer to browse this repository's Copilot marketplace from VS Code without installing plugins automatically, there's a minimal local extension scaffold at `vscode/marketplace-browser` that provides a read-only catalog view. It reads `.github/copilot-plugin/marketplace.json` and shows plugin metadata; actions are explicit and non-destructive (copy install command, open plugin folder, view docs, or prefill the install command into a terminal).
+
+To use it locally:
+
+```bash
+# open this repo in VS Code, then run the Extension Development Host (Debug -> Run Extension)
+# In the host window, open Command Palette and run: "Copilot: Open Marketplace"
+```
+
+This reproduces the README behavior: the marketplace is discoverable but agents/skills are only loaded when you explicitly run `/plugin install <name>`.
+
+Install the packaged VSIX (optional)
+
+If you prefer to install the packaged extension into your regular VS Code rather than running the Extension Development Host, you can install the produced VSIX file:
+
+```bash
+# from the repo root
+code --install-extension vscode/marketplace-browser/copilot-marketplace-browser-0.1.0.vsix
+```
+
+After installing the VSIX, reload VS Code and run the Command Palette -> "Copilot: Open Marketplace" to open the read-only catalog UI.
+
+To remove the extension later:
+
+```bash
+code --uninstall-extension copilot-marketplace-browser
+```
+
+
 
 ### Plugins vs Agents
 
@@ -97,17 +129,17 @@ You install **plugins**, which bundle agents:
 /plugin install typescript-pro
 
 # ✅ Right - install the plugin
-/plugin install javascript-typescript@claude-code-workflows
+/plugin install javascript-typescript@copilot-workflows
 ```
 
 ### Troubleshooting
 
-**"Plugin not found"** → Use plugin names, not agent names. Add `@claude-code-workflows` suffix.
+**"Plugin not found"** → Use plugin names, not agent names. Add `@copilot-workflows` suffix.
 
 **Plugins not loading** → Clear cache and reinstall:
 
 ```bash
-rm -rf ~/.claude/plugins/cache/claude-code-workflows && rm ~/.claude/plugins/installed_plugins.json
+rm -rf ~/.github/copilot/plugins/cache/copilot-workflows && rm ~/.github/copilot/plugins/installed_plugins.json
 ```
 
 ## Documentation
@@ -126,16 +158,16 @@ rm -rf ~/.claude/plugins/cache/claude-code-workflows && rm ~/.claude/plugins/ins
 - [Essential Plugins](docs/plugins.md#quick-start---essential-plugins) - Top plugins for immediate productivity
 - [Command Reference](docs/usage.md#command-reference-by-category) - All slash commands organized by category
 - [Multi-Agent Workflows](docs/usage.md#multi-agent-workflow-examples) - Pre-configured orchestration examples
-- [Model Configuration](docs/agents.md#model-configuration) - Haiku/Sonnet hybrid orchestration
+- [Model Configuration](docs/agents.md#model-configuration) - GPT-4o-mini/GPT-4o-mini hybrid orchestration
 
 ## What's New
 
 ### Agent Teams Plugin (NEW)
 
-Orchestrate multi-agent teams for parallel workflows using Claude Code's experimental Agent Teams feature:
+Orchestrate multi-agent teams for parallel workflows using GitHub Copilot's experimental Agent Teams feature:
 
 ```bash
-/plugin install agent-teams@claude-code-workflows
+/plugin install agent-teams@copilot-workflows
 ```
 
 - **7 Team Presets** — `review`, `debug`, `feature`, `fullstack`, `research`, `security`, `migration`
@@ -152,10 +184,10 @@ Includes 4 specialized agents, 7 commands, and 6 skills with reference documenta
 
 ### Conductor Plugin — Context-Driven Development
 
-Transforms Claude Code into a project management tool with a structured **Context → Spec & Plan → Implement** workflow:
+Transforms GitHub Copilot into a project management tool with a structured **Context → Spec & Plan → Implement** workflow:
 
 ```bash
-/plugin install conductor@claude-code-workflows
+/plugin install conductor@copilot-workflows
 ```
 
 - **Interactive Setup** — `/conductor:setup` creates product vision, tech stack, workflow rules, and style guides
@@ -169,7 +201,7 @@ Transforms Claude Code into a project management tool with a structured **Contex
 
 ### Agent Skills (146 skills across 21 plugins)
 
-Specialized knowledge packages following Anthropic's progressive disclosure architecture:
+Specialized knowledge packages following GitHub's progressive disclosure architecture:
 
 **Language Development:**
 
@@ -203,12 +235,12 @@ Strategic model assignment for optimal performance and cost:
 
 | Tier       | Model    | Agents | Use Case                                                                                        |
 | ---------- | -------- | ------ | ----------------------------------------------------------------------------------------------- |
-| **Tier 1** | Opus 4.6 | 42     | Critical architecture, security, ALL code review, production coding (language pros, frameworks) |
+| **Tier 1** | GPT-4o 4.6 | 42     | Critical architecture, security, ALL code review, production coding (language pros, frameworks) |
 | **Tier 2** | Inherit  | 42     | Complex tasks - user chooses model (AI/ML, backend, frontend/mobile, specialized)               |
-| **Tier 3** | Sonnet   | 51     | Support with intelligence (docs, testing, debugging, network, API docs, DX, legacy, payments)   |
-| **Tier 4** | Haiku    | 18     | Fast operational tasks (SEO, deployment, simple docs, sales, content, search)                   |
+| **Tier 3** | GPT-4o-mini   | 51     | Support with intelligence (docs, testing, debugging, network, API docs, DX, legacy, payments)   |
+| **Tier 4** | GPT-4o-mini    | 18     | Fast operational tasks (SEO, deployment, simple docs, sales, content, search)                   |
 
-**Why Opus 4.6 for Critical Agents?**
+**Why GPT-4o 4.6 for Critical Agents?**
 
 - 80.8% on SWE-bench (industry-leading)
 - 65% fewer tokens for complex tasks
@@ -217,23 +249,23 @@ Strategic model assignment for optimal performance and cost:
 **Tier 2 Flexibility (`inherit`):**
 Agents marked `inherit` use your session's default model, letting you balance cost and capability:
 
-- Set via `claude --model opus` or `claude --model sonnet` when starting a session
-- Falls back to Sonnet 4.6 if no default specified
+- Set via `copilot --model gpt-4o` or `copilot --model gpt-4o-mini` when starting a session
+- Falls back to GPT-4o-mini 4.6 if no default specified
 - Perfect for frontend/mobile developers who want cost control
-- AI/ML engineers can choose Opus for complex model work
+- AI/ML engineers can choose GPT-4o for complex model work
 
 **Cost Considerations:**
 
-- **Opus 4.6**: $5/$25 per million input/output tokens - Premium for critical work
-- **Sonnet 4.6**: $3/$15 per million tokens - Balanced performance/cost
-- **Haiku 4.5**: $1/$5 per million tokens - Fast, cost-effective operations
-- Opus's 65% token reduction on complex tasks often offsets higher rate
+- **GPT-4o 4.6**: $5/$25 per million input/output tokens - Premium for critical work
+- **GPT-4o-mini 4.6**: $3/$15 per million tokens - Balanced performance/cost
+- **GPT-4o-mini 4.5**: $1/$5 per million tokens - Fast, cost-effective operations
+- GPT-4o's 65% token reduction on complex tasks often offsets higher rate
 - Use `inherit` tier to control costs for high-volume use cases
 
 Orchestration patterns combine models for efficiency:
 
 ```
-Opus (architecture) → Sonnet (development) → Haiku (deployment)
+GPT-4o (architecture) → GPT-4o-mini (development) → GPT-4o-mini (deployment)
 ```
 
 [→ View model configuration details](docs/agents.md#model-configuration)
@@ -328,8 +360,8 @@ Three-tier architecture for token efficiency:
 ### Repository Structure
 
 ```
-claude-agents/
-├── .claude-plugin/
+copilot-agents/
+├── .github/copilot-plugin/
 │   └── marketplace.json          # 72 plugins
 ├── plugins/
 │   ├── python-development/
@@ -358,7 +390,7 @@ To add new agents, skills, or commands:
    - `skills/` - For modular knowledge packages
 3. Follow naming conventions (lowercase, hyphen-separated)
 4. Write clear activation criteria and comprehensive content
-5. Update the plugin definition in `.claude-plugin/marketplace.json`
+5. Update the plugin definition in `.github/copilot-plugin/marketplace.json`
 
 See [Architecture Documentation](docs/architecture.md) for detailed guidelines.
 
@@ -366,11 +398,9 @@ See [Architecture Documentation](docs/architecture.md) for detailed guidelines.
 
 ### Documentation
 
-- [Claude Code Documentation](https://docs.claude.com/en/docs/claude-code/overview)
-- [Plugins Guide](https://docs.claude.com/en/docs/claude-code/plugins)
-- [Subagents Guide](https://docs.claude.com/en/docs/claude-code/sub-agents)
-- [Agent Skills Guide](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview)
-- [Slash Commands Reference](https://docs.claude.com/en/docs/claude-code/slash-commands)
+- [GitHub Copilot Documentation](https://github.com/features/copilot)
+- [Extensions Guide](https://docs.github.com/en/copilot/building-copilot-extensions)
+- [Agents Guide](https://docs.github.com/en/copilot/using-github-copilot/using-github-copilot-chat)
 
 ### This Repository
 
@@ -386,4 +416,4 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=wshobson/agents&type=date&legend=top-left)](https://www.star-history.com/#wshobson/agents&type=date&legend=top-left)
+[![Star History Chart](https://api.star-history.com/svg?repos=arunahk/agents&type=date&legend=top-left)](https://www.star-history.com/#arunahk/agents&type=date&legend=top-left)

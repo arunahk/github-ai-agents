@@ -6,7 +6,7 @@ version: 1.0.2
 
 # Team Composition Patterns
 
-Best practices for composing multi-agent teams, selecting team sizes, choosing agent types, and configuring display modes for Claude Code's Agent Teams feature.
+Best practices for composing multi-agent teams, selecting team sizes, choosing agent types, and configuring display modes for GitHub Copilot's Agent Teams feature.
 
 ## When to Use This Skill
 
@@ -94,7 +94,7 @@ When spawning teammates with the Task tool, choose `subagent_type` based on what
 
 ## Display Mode Configuration
 
-Configure in `~/.claude/settings.json`:
+Configure in `~/.github/copilot/settings.json`:
 
 ```json
 {

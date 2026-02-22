@@ -131,7 +131,7 @@ If a teammate rejects shutdown:
 
 Find team members by reading the config file:
 
-**Location**: `~/.claude/teams/{team-name}/config.json`
+**Location**: `~/.github/copilot/teams/{team-name}/config.json`
 
 **Structure**:
 

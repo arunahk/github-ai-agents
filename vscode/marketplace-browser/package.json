@@ -1,0 +1,35 @@
+{
+  "name": "copilot-marketplace-browser",
+  "displayName": "Copilot Marketplace Browser",
+  "description": "Browse the repository's Copilot marketplace manifest and plugin catalog (read-only UI).",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "main": "extension.js",
+  "activationEvents": [
+    "onCommand:copilotMarketplace.open"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "copilotMarketplace.open",
+        "title": "Copilot: Open Marketplace"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "node ./node_modules/vscode/bin/install",
+    "package": "vsce package || true"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.7.1",
+    "vscode": "^0.9.9"
+  },
+  "keywords": [
+    "copilot",
+    "marketplace",
+    "plugins",
+    "catalog"
+  ]
+}

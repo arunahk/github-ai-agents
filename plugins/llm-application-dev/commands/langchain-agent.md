@@ -28,7 +28,7 @@ Build sophisticated AI agent system for: $ARGUMENTS
 ```python
 from langgraph.graph import StateGraph, MessagesState, START, END
 from langgraph.prebuilt import create_react_agent
-from langchain_anthropic import ChatAnthropic
+from langchain_openai import ChatOpenAI
 
 class AgentState(TypedDict):
     messages: Annotated[list, "conversation history"]
@@ -37,8 +37,8 @@ class AgentState(TypedDict):
 
 ### Model & Embeddings
 
-- **Primary LLM**: Claude Sonnet 4.6 (`claude-sonnet-4-6`)
-- **Embeddings**: Voyage AI (`voyage-3-large`) - officially recommended by Anthropic for Claude
+- **Primary LLM**: Copilot GPT-4o-mini 4.6 (`gpt-4o-mini`)
+- **Embeddings**: Voyage AI (`voyage-3-large`) - officially recommended by GitHub for Copilot
 - **Specialized**: `voyage-code-3` (code), `voyage-finance-2` (finance), `voyage-law-2` (legal)
 
 ## Agent Types
@@ -69,7 +69,7 @@ class AgentState(TypedDict):
 from langchain_voyageai import VoyageAIEmbeddings
 from langchain_pinecone import PineconeVectorStore
 
-# Setup embeddings (voyage-3-large recommended for Claude)
+# Setup embeddings (voyage-3-large recommended for Copilot)
 embeddings = VoyageAIEmbeddings(model="voyage-3-large")
 
 # Vector store with hybrid search
@@ -158,7 +158,7 @@ from langsmith.evaluation import evaluate
 # Run evaluation suite
 eval_config = RunEvalConfig(
     evaluators=["qa", "context_qa", "cot_qa"],
-    eval_llm=ChatAnthropic(model="claude-sonnet-4-6")
+    eval_llm=ChatOpenAI(model="gpt-4o-mini")
 )
 
 results = await evaluate(
@@ -209,7 +209,7 @@ async def call_with_retry():
 
 ## Implementation Checklist
 
-- [ ] Initialize LLM with Claude Sonnet 4.6
+- [ ] Initialize LLM with Copilot GPT-4o-mini 4.6
 - [ ] Setup Voyage AI embeddings (voyage-3-large)
 - [ ] Create tools with async support and error handling
 - [ ] Implement memory system (choose type based on use case)

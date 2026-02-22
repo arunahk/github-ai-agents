@@ -1,12 +1,12 @@
-# LLM Application Development Plugin for Claude Code
+# LLM Application Development Plugin for GitHub Copilot
 
 Build production-ready LLM applications, advanced RAG systems, and intelligent agents with modern AI patterns.
 
 ## Version 2.0.0 Highlights
 
 - **LangGraph Integration**: Updated from deprecated LangChain patterns to LangGraph StateGraph workflows
-- **Modern Model Support**: Claude Opus 4.6/Sonnet 4.6/Haiku 4.5 and GPT-5.2/GPT-5-mini
-- **Voyage AI Embeddings**: Recommended embedding models for Claude applications
+- **Modern Model Support**: Copilot GPT-4o 4.6/GPT-4o-mini 4.6/GPT-4o-mini 4.5 and GPT-5.2/GPT-5-mini
+- **Voyage AI Embeddings**: Recommended embedding models for Copilot applications
 - **Structured Outputs**: Pydantic-based structured output patterns
 
 ## Features
@@ -71,8 +71,8 @@ Build production-ready LLM applications, advanced RAG systems, and intelligent a
 ### 2.0.0 (January 2026)
 
 - **Breaking**: Migrated from LangChain 0.x to LangChain 1.x/LangGraph
-- **Breaking**: Updated model references to Claude 4.6 and GPT-5.2
-- Added Voyage AI as primary embedding recommendation for Claude apps
+- **Breaking**: Updated model references to GPT-4o and GPT-5.2
+- Added Voyage AI as primary embedding recommendation for Copilot apps
 - Added LangGraph StateGraph patterns replacing deprecated `initialize_agent()`
 - Added structured outputs with Pydantic
 - Added async patterns with checkpointers

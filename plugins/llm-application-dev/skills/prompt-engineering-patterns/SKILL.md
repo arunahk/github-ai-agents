@@ -70,7 +70,7 @@ Master advanced prompt engineering techniques to maximize LLM performance, relia
 ## Quick Start
 
 ```python
-from langchain_anthropic import ChatAnthropic
+from langchain_openai import ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate
 from pydantic import BaseModel, Field
 
@@ -81,7 +81,7 @@ class SQLQuery(BaseModel):
     tables_used: list[str] = Field(description="List of tables referenced")
 
 # Initialize model with structured output
-llm = ChatAnthropic(model="claude-sonnet-4-6")
+llm = ChatOpenAI(model="gpt-4o-mini")
 structured_llm = llm.with_structured_output(SQLQuery)
 
 # Create prompt template
@@ -108,7 +108,7 @@ print(result.explanation)
 ### Pattern 1: Structured Output with Pydantic
 
 ```python
-from anthropic import Anthropic
+from github import GitHub
 from pydantic import BaseModel, Field
 from typing import Literal
 import json
@@ -121,10 +121,10 @@ class SentimentAnalysis(BaseModel):
 
 async def analyze_sentiment(text: str) -> SentimentAnalysis:
     """Analyze sentiment with structured output."""
-    client = Anthropic()
+    client = GitHub()
 
     message = client.messages.create(
-        model="claude-sonnet-4-6",
+        model="gpt-4o-mini",
         max_tokens=500,
         messages=[{
             "role": "user",
@@ -421,13 +421,13 @@ Summary:"""
 ### Caching Common Prefixes
 
 ```python
-from anthropic import Anthropic
+from github import GitHub
 
-client = Anthropic()
+client = GitHub()
 
 # Use prompt caching for repeated system prompts
 response = client.messages.create(
-    model="claude-sonnet-4-6",
+    model="gpt-4o-mini",
     max_tokens=1000,
     system=[
         {
@@ -474,7 +474,7 @@ Track these KPIs for your prompts:
 
 ## Resources
 
-- [Anthropic Prompt Engineering Guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering)
-- [Claude Prompt Caching](https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching)
+- [GitHub Prompt Engineering Guide](https://docs.github.com/en/docs/build-with-copilot/prompt-engineering)
+- [Copilot Prompt Caching](https://docs.github.com/en/docs/build-with-copilot/prompt-caching)
 - [OpenAI Prompt Engineering](https://platform.openai.com/docs/guides/prompt-engineering)
 - [LangChain Prompts](https://python.langchain.com/docs/concepts/prompts/)

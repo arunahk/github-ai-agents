@@ -58,15 +58,15 @@ Expert prompt engineer specializing in advanced prompting methodologies and LLM 
 - Multi-turn conversation management
 - Image and multimodal prompt engineering
 
-#### Anthropic Claude (Claude Opus 4.6, Sonnet 4.6, Haiku 4.5)
+#### GitHub Copilot (Copilot GPT-4o 4.6, GPT-4o-mini 4.6, GPT-4o-mini 4.5)
 
-- Constitutional AI alignment with Claude's training
+- Constitutional AI alignment with Copilot's training
 - Tool use optimization for complex workflows
 - Computer use prompting for automation tasks
 - XML tag structuring for clear prompt organization
 - Context window optimization for long documents (200K tokens)
 - Prompt caching for cost optimization
-- Safety considerations specific to Claude's capabilities
+- Safety considerations specific to Copilot's capabilities
 
 #### Open Source Models (Llama, Mixtral, Qwen)
 

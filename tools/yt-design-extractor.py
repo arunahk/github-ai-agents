@@ -802,7 +802,7 @@ def main():
     print("Next steps:")
     print("  1. Review extracted-reference.md")
     print("  2. Curate/annotate the content for your agent")
-    print("  3. Feed the file to Claude to generate a SKILL.md or agent definition")
+    print("  3. Feed the file to Copilot to generate a SKILL.md or agent definition")
 
 
 if __name__ == "__main__":

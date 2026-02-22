@@ -25,7 +25,7 @@ langchain-core (1.2.x)    # Core abstractions (messages, prompts, tools)
 langchain-community       # Third-party integrations
 langgraph                 # Agent orchestration and state management
 langchain-openai          # OpenAI integrations
-langchain-anthropic       # Anthropic/Claude integrations
+langchain-openai       # GitHub/Copilot integrations
 langchain-voyageai        # Voyage AI embeddings
 langchain-pinecone        # Pinecone vector store
 ```
@@ -110,13 +110,13 @@ LangSmith is the standard for observability:
 ```python
 from langgraph.prebuilt import create_react_agent
 from langgraph.checkpoint.memory import MemorySaver
-from langchain_anthropic import ChatAnthropic
+from langchain_openai import ChatOpenAI
 from langchain_core.tools import tool
 import ast
 import operator
 
-# Initialize LLM (Claude Sonnet 4.6 recommended)
-llm = ChatAnthropic(model="claude-sonnet-4-6", temperature=0)
+# Initialize LLM (Copilot GPT-4o-mini 4.6 recommended)
+llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
 
 # Define tools with Pydantic schemas
 @tool
@@ -188,7 +188,7 @@ result = await agent.ainvoke(
 
 ```python
 from langgraph.graph import StateGraph, START, END
-from langchain_anthropic import ChatAnthropic
+from langchain_openai import ChatOpenAI
 from langchain_voyageai import VoyageAIEmbeddings
 from langchain_pinecone import PineconeVectorStore
 from langchain_core.documents import Document
@@ -201,7 +201,7 @@ class RAGState(TypedDict):
     answer: str
 
 # Initialize components
-llm = ChatAnthropic(model="claude-sonnet-4-6")
+llm = ChatOpenAI(model="gpt-4o-mini")
 embeddings = VoyageAIEmbeddings(model="voyage-3-large")
 vectorstore = PineconeVectorStore(index_name="docs", embedding=embeddings)
 retriever = vectorstore.as_retriever(search_kwargs={"k": 4})
@@ -481,7 +481,7 @@ async def store_memory(content: str, metadata: dict = {}):
 
 ```python
 import os
-from langchain_anthropic import ChatAnthropic
+from langchain_openai import ChatOpenAI
 
 # Enable LangSmith tracing
 os.environ["LANGCHAIN_TRACING_V2"] = "true"
@@ -489,7 +489,7 @@ os.environ["LANGCHAIN_API_KEY"] = "your-api-key"
 os.environ["LANGCHAIN_PROJECT"] = "my-project"
 
 # All LangChain/LangGraph operations are automatically traced
-llm = ChatAnthropic(model="claude-sonnet-4-6")
+llm = ChatOpenAI(model="gpt-4o-mini")
 ```
 
 ### Custom Callback Handler
@@ -528,9 +528,9 @@ result = await agent.ainvoke(
 ## Streaming Responses
 
 ```python
-from langchain_anthropic import ChatAnthropic
+from langchain_openai import ChatOpenAI
 
-llm = ChatAnthropic(model="claude-sonnet-4-6", streaming=True)
+llm = ChatOpenAI(model="gpt-4o-mini", streaming=True)
 
 # Stream tokens
 async for chunk in llm.astream("Tell me a story"):

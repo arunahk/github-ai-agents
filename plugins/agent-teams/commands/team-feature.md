@@ -9,7 +9,7 @@ Orchestrate parallel feature development with multiple implementer agents. Decom
 
 ## Pre-flight Checks
 
-1. Verify `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1` is set
+1. Verify `COPILOT_EXPERIMENTAL_AGENT_TEAMS=1` is set
 2. Parse `$ARGUMENTS`:
    - `<feature-description>`: description of the feature to build
    - `--team-size N`: number of implementers (default: 2)

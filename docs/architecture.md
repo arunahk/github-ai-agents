@@ -8,7 +8,7 @@ This marketplace follows industry best practices with a focus on granularity, co
 
 - Each plugin does **one thing well** (Unix philosophy)
 - Clear, focused purposes (describable in 5-10 words)
-- Average plugin size: **3.4 components** (follows Anthropic's 2-8 pattern)
+- Average plugin size: **3.4 components** (follows GitHub's 2-8 pattern)
 - **Zero bloated plugins** - all plugins focused and purposeful
 
 ### Composability Over Bundling
@@ -52,7 +52,7 @@ This marketplace follows industry best practices with a focus on granularity, co
 
 - Domain experts with deep knowledge
 - Organized across architecture, languages, infrastructure, quality, data/AI, documentation, business, and SEO
-- Model-optimized with three-tier strategy (Opus, Sonnet, Haiku) for performance and cost
+- Model-optimized with three-tier strategy (GPT-4o, GPT-4o-mini, GPT-4o-mini) for performance and cost
 
 **15 Workflow Orchestrators**
 
@@ -74,13 +74,13 @@ This marketplace follows industry best practices with a focus on granularity, co
 - Modular knowledge packages
 - Progressive disclosure architecture
 - Domain-specific expertise across 18 plugins
-- Spec-compliant (Anthropic Agent Skills Specification)
+- Spec-compliant (GitHub Agent Skills Specification)
 
 ## Repository Structure
 
 ```
-claude-agents/
-├── .claude-plugin/
+copilot-agents/
+├── .github/copilot-plugin/
 │   └── marketplace.json          # Marketplace catalog (67 plugins)
 ├── plugins/                       # Isolated plugin directories
 │   ├── python-development/
@@ -176,7 +176,7 @@ Skills use a three-tier architecture for token efficiency:
 
 ### Specification Compliance
 
-All skills follow the [Agent Skills Specification](https://github.com/anthropics/skills/blob/main/agent_skills_spec.md):
+All skills follow the [Agent Skills Specification](https://github.com/github/skills/blob/main/agent_skills_spec.md):
 
 ```yaml
 ---
@@ -200,17 +200,17 @@ See [Agent Skills](./agent-skills.md) for complete details on the 107 skills.
 
 ### Two-Tier Architecture
 
-The system uses Claude Opus and Sonnet models strategically:
+The system uses Copilot GPT-4o and GPT-4o-mini models strategically:
 
 | Model  | Count     | Use Case                                     |
 | ------ | --------- | -------------------------------------------- |
-| Opus   | 42 agents | Critical architecture, security, code review |
-| Sonnet | 39 agents | Complex tasks, support with intelligence     |
-| Haiku  | 18 agents | Fast operational tasks                       |
+| GPT-4o   | 42 agents | Critical architecture, security, code review |
+| GPT-4o-mini | 39 agents | Complex tasks, support with intelligence     |
+| GPT-4o-mini  | 18 agents | Fast operational tasks                       |
 
 ### Selection Criteria
 
-**Haiku - Fast Execution & Deterministic Tasks**
+**GPT-4o-mini - Fast Execution & Deterministic Tasks**
 
 - Generating code from well-defined specifications
 - Creating tests following established patterns
@@ -221,7 +221,7 @@ The system uses Claude Opus and Sonnet models strategically:
 - Processing SEO optimization tasks
 - Managing deployment pipelines
 
-**Sonnet - Complex Reasoning & Architecture**
+**GPT-4o-mini - Complex Reasoning & Architecture**
 
 - Designing system architecture
 - Making technology selection decisions
@@ -237,16 +237,16 @@ The system uses Claude Opus and Sonnet models strategically:
 Combine models for optimal performance and cost:
 
 ```
-Planning Phase (Sonnet) → Execution Phase (Haiku) → Review Phase (Sonnet)
+Planning Phase (GPT-4o-mini) → Execution Phase (GPT-4o-mini) → Review Phase (GPT-4o-mini)
 
 Example:
-backend-architect (Sonnet) designs API
+backend-architect (GPT-4o-mini) designs API
   ↓
-Generate endpoints (Haiku) implements spec
+Generate endpoints (GPT-4o-mini) implements spec
   ↓
-test-automator (Haiku) creates tests
+test-automator (GPT-4o-mini) creates tests
   ↓
-code-reviewer (Sonnet) validates architecture
+code-reviewer (GPT-4o-mini) validates architecture
 ```
 
 ## Performance & Quality
@@ -343,7 +343,7 @@ Feature Development Workflow:
 
 ### Marketplace Updates
 
-- Marketplace catalog in `.claude-plugin/marketplace.json`
+- Marketplace catalog in `.github/copilot-plugin/marketplace.json`
 - Semantic versioning for plugins
 - Backward compatibility maintained
 - Clear migration guides for breaking changes
@@ -385,7 +385,7 @@ Feature Development Workflow:
 - **Focused scope** - Single responsibility
 - **Complete documentation** - What, when, how
 - **Tested functionality** - Verify before committing
-- **Spec compliance** - Follow Anthropic guidelines
+- **Spec compliance** - Follow GitHub guidelines
 
 ## See Also
 

@@ -150,9 +150,9 @@ gpt5_optimized = """
 
 ````
 
-**Claude 4.6/4.5**
+**GPT-4o/4.5**
 ```python
-claude_optimized = """
+copilot_optimized = """
 <context>
 {background_information}
 </context>
@@ -607,7 +607,7 @@ testing_recommendations:
   metrics: ["accuracy", "satisfaction", "cost"]
 
 deployment_strategy:
-  model: "GPT-5.2 for quality, Claude 4.6 for safety"
+  model: "GPT-5.2 for quality, GPT-4o for safety"
   temperature: 0.7
   max_tokens: 2000
   monitoring: "Track success, latency, feedback"

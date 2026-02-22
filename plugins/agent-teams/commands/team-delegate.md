@@ -14,7 +14,7 @@ Manage task assignments and team workload. Provides a delegation dashboard showi
    - `--message member-name 'content'`: send a message to a specific member
    - `--rebalance`: analyze and rebalance workload distribution
 
-2. Read team config from `~/.claude/teams/{team-name}/config.json` using the Read tool
+2. Read team config from `~/.github/copilot/teams/{team-name}/config.json` using the Read tool
 3. Call `TaskList` to get current state
 
 ## Action: Assign Task
@@ -91,4 +91,4 @@ If no action flag is provided, display the full delegation dashboard:
   - Assign #7 to implementer-2 (low workload)
 ```
 
-**Tip**: Use Shift+Tab to enter Claude Code's built-in delegate mode for ad-hoc task delegation.
+**Tip**: Use Shift+Tab to enter GitHub Copilot's built-in delegate mode for ad-hoc task delegation.
